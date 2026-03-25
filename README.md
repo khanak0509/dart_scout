@@ -33,16 +33,6 @@ No config needed. It skips common build/cache dirs: `.dart_tool`, `build`, `.pub
 - `--no-color` — disable ANSI colors
 - `--verbose, -v` — more detail
 
-## CI note
-Push it to GitHub and wire a workflow to run:
-```bash
-dart analyze
-dart test
-dart run bin/dart_scout.dart analyze --json
-```
-
-## Contributing
-Issues and PRs welcome. If you have ideas for better security feeds or heuristics, please open a discussion.
 
 ## Why you’d use it
 You get a fast, no-setup health snapshot for any Dart/Flutter repo. Great for PR gates, quick audits, or local hygiene checks before you push.
