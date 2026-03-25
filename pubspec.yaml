@@ -1,0 +1,25 @@
+name: dart_scout
+description: A Dart/Flutter project health analyzer CLI tool
+version: 1.0.0
+homepage: https://github.com/yourname/dart_scout
+repository: https://github.com/yourname/dart_scout
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+executables:
+  dart_scout: dart_scout
+
+dependencies:
+  args: ^2.4.0
+  http: ^1.6.0
+  yaml: ^3.1.1
+  path: ^1.8.3
+  ansi_styles: ^0.3.2
+  package_config: ^2.0.1
+
+dev_dependencies:
+  test: ^1.21.0
+  mockito: ^5.4.0
+  build_runner: ^2.4.0
+  lints: ^2.0.1

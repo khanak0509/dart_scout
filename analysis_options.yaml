@@ -1,0 +1,14 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    - '**/.dart_tool/**'
+    - '**/build/**'
+    - '**/.pub-cache/**'
+    - '**/.git/**'
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
+    prefer_final_fields: true
